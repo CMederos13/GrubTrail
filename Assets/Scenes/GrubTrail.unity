@@ -893,7 +893,11 @@ MonoBehaviour:
   rearRightMesh: {fileID: 0}
   motorTorque: 1500
   brakeTorque: 3000
-  maxSteerAngle: 30
+  maxSteerAngle: 35
+  handbrakeTorque: 6000
+  coastBrake: 250
+  reverseSwitchSpeed: 1
+  steerSpeed: 90
   centerOfMassOffset: {x: 0, y: -0.5, z: 0}
 --- !u!1 &1016537263
 GameObject:
