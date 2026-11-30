@@ -50,3 +50,6 @@ crashlytics-build.properties
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Personal files that are not part of the game
+/Claude outputs/
